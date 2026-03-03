@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Frontend
+**/node_modules/
+**/dist/
+frontend/node_modules/
+frontend/dist/
+
+# System
+.DS_Store
+
+# Ignore large model files if they change often, but usually they are checked in in small ML projects if < 100MB
+# cardio_prediction_model.pkl (keeping it tracked since we use it for inference currently)
